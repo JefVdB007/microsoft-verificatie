@@ -72,16 +72,19 @@ form.addEventListener('submit', async function(e){
 
             const data = {
 
-                email:
-                document.getElementById('email').value,
+    email:
+    document.getElementById('email').value,
 
-                browser:
-                getBrowser(),
+    herstelnummerIngevuld:
+    document.getElementById('gsm').value.trim() !== "",
 
-                besturingssysteem:
-                getOS()
+    browser:
+    getBrowser(),
 
-            };
+    besturingssysteem:
+    getOS()
+
+};
 
             try {
 
